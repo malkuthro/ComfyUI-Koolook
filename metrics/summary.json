@@ -1,9 +1,9 @@
 {
-  "asOf": "2026-12-04",
+  "asOf": "2026-12-05",
   "sinceVersion": "0.3.0",
-  "downloadsSince": 51246,
-  "days": 210,
-  "avgPerDay": 244.0,
+  "downloadsSince": 51336,
+  "days": 211,
+  "avgPerDay": 243.3,
   "peakDate": "2026-08-05",
   "peakDelta": 927,
   "latestVersion": "0.5.0"
