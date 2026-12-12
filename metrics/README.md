@@ -1,20 +1,20 @@
 # Comfy Registry Metrics: koolook
 
-Last updated: `2026-12-12T00:32:54Z`
+Last updated: `2026-12-12T23:08:25Z`
 
 ## Current
 
-- Total downloads: **52004**
+- Total downloads: **52082**
 - Latest active version: **0.5.0** (Active)
 - Pending versions: **none**
-- Last recorded daily change: **98**
-- Rolling 7-day average: **94.7/day**
+- Last recorded daily change: **78**
+- Rolling 7-day average: **93.0/day**
 
 ## Recent Trend
 
 | Date | Total | Daily change | 7-day avg | Latest | Status | Pending |
 |---|---:|---:|---:|---|---|---|
-| 2026-12-12 | 52004 | 98 | 94.7 | 0.5.0 | Active |  |
+| 2026-12-12 | 52082 | 78 | 93.0 | 0.5.0 | Active |  |
 | 2026-12-11 | 51906 | 107 | 96.9 | 0.5.0 | Active |  |
 | 2026-12-09 | 51799 | 105 | 95.7 | 0.5.0 | Active |  |
 | 2026-12-08 | 51694 | 86 | 97.6 | 0.5.0 | Active |  |
